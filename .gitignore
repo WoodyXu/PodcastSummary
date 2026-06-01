@@ -1,0 +1,26 @@
+# OS
+.DS_Store
+
+# Python venvs
+.venv/
+.venv-py/
+.venv-whisper/
+
+# Caches
+.hf-cache/
+.uv-cache/
+.pip-cache/
+.pycache-local/
+.clang-module-cache/
+**/__pycache__/
+**/.pytest_cache/
+
+# Run artifacts
+output/
+.skills/*/output/
+
+# Local Claude Code state
+.claude/settings.local.json
+
+# Vendored deps
+wheels/

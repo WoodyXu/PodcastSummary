@@ -1,0 +1,20 @@
+output_dir: output
+chunk_minutes: 30
+workers: 4
+
+download:
+  timeout_seconds: 30
+  retries: 3
+  user_agent: "Mozilla/5.0"
+
+transcription:
+  provider: faster-whisper
+  language: zh
+  model_size: medium
+  device: auto
+  compute_type: auto
+  custom_command: null
+
+summary:
+  max_takeaways: 6
+  prompt_path: prompts/summarize_takeaways.md

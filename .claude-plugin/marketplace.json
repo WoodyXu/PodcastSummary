@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "xiaoyuzhou-transcript-summarizer-skills",
+  "description": "Claude Code marketplace entry for the Xiaoyuzhou Podcast Transcript Summarizer skill.",
+  "owner": {
+    "name": "XuQuan"
+  },
+  "plugins": [
+    {
+      "name": "xiaoyuzhou-transcript-summarizer",
+      "description": "Take a Xiaoyuzhou (小宇宙) podcast episode URL and produce a full transcript plus up to 6 key takeaways.",
+      "source": "./",
+      "skills": [
+        "./skills/xiaoyuzhou-transcript-summarizer"
+      ],
+      "homepage": "https://github.com/WoodyXu/PodcastSummary"
+    }
+  ]
+}
